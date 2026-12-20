@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there, I'm JohnHerrera095 ✨
 
-<!--
-**JohnHerrera095/JohnHerrera095** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker. Making bits behave.
 
-Here are some ideas to get you started:
+> Hey there — Indie hacker · Perl · native Catalan, fluent Hebrew · space
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Bash and R; Building a notes app; Exploring developer tooling.
+
+**What do you do?**
+I'm a indie hacker. Lifelong learner. Based in Auckland.
+
+**What do you work with?**
+Python, Go & Rust, C & Linux, Python & PyTorch, Python & Django, TypeScript & React.
+
+**What do you do outside of code?**
+Enjoys jazz and coffee. Always up for a good book recommendation.
+
+**What are you interested in?**
+Mostly type systems and CSS.
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
